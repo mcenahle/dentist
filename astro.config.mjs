@@ -8,6 +8,7 @@ export default defineConfig({
   integrations: [
     starlight({
       title: "dentist.dpdns.org",
+      favicon: "/favicon.ico",
       defaultLocale: "zh-CN",
       locales: {
         root: {
