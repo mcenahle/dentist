@@ -34,7 +34,7 @@ export default defineConfig({
           items: [
             // Each item here is one entry in the navigation menu.
             {
-              label: "我去过的牙科诊所",
+              label: "我去过的牙科医疗机构",
               slug: "dental-clinics-i-have-visited",
             },
           ],
